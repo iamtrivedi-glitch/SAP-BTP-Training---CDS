@@ -1,0 +1,8 @@
+@EndUserText.label: 'fiori travel app'
+define service Zat_fiori_travel {
+  expose zat_c_travel_fiori  as Travel;
+  expose zat_i_fiori_agency  as Agency;
+  expose zat_view_fiori_cust as Customer;
+  expose I_Currency;
+  expose I_Country;
+}

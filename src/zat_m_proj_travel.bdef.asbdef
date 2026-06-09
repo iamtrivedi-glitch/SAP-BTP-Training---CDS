@@ -1,0 +1,30 @@
+projection;
+//strict ( 2 ); //Uncomment this line in order to enable strict mode 2. The strict mode has two variants (strict(1), strict(2)) and is prerequisite to be future proof regarding syntax and to be able to release your BO.
+
+define behavior for ZAT_M_proj_travel //alias <alias_name>
+{
+  use create;
+  use update;
+  use delete;
+  use action createTravelBytemplate;
+  use association _booking { create; }
+}
+
+define behavior for zat_m_proj_booking //alias <alias_name>
+{
+  use update;
+  use delete;
+
+  use association _travel;
+//  hide the create button from booking suppliment
+//  use association _booksuppl { create; }
+}
+
+//define behavior for ZAT_M_PROJ_BOOKINGSUPPL //alias <alias_name>
+//{
+//  use update;
+//  use delete;
+//
+//  use association _travel;
+//  use association _booking;
+//}

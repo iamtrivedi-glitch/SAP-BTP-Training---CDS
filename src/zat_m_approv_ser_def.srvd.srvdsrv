@@ -1,0 +1,5 @@
+@EndUserText.label: 'service deifinition for managed fiori travel app approver'
+define service ZAT_M_APPROV_SER_DEF {
+  expose ZAT_M_APPROV_TRAVEL;
+  expose ZAT_M_APPROV_BOOKING;
+}

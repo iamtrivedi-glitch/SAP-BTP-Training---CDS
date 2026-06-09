@@ -1,0 +1,5 @@
+CLASS zbp_at_c_travel_fiori DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF zat_c_travel_fiori.
+ENDCLASS.
+
+CLASS zbp_at_c_travel_fiori IMPLEMENTATION.
+ENDCLASS.

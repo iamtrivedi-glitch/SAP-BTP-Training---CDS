@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service definition for conumption view'
+define service ZAT_C_SALES_SDF {
+  expose zat_c_sales;
+}

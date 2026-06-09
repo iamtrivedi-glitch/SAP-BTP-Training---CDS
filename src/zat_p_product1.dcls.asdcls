@@ -1,0 +1,12 @@
+@EndUserText.label: 'access control'
+@MappingRole: true
+define role ZAT_P_PRODUCT1 {
+    grant
+        select
+            on
+                ZAT_P_PRODUCT1
+                    where
+                        category = 'DELL';
+//                        or entity_element_2 = aspect user;
+                        
+}

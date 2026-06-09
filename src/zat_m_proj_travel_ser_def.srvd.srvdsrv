@@ -1,0 +1,10 @@
+@EndUserText.label: 'service deifinition for managed fiori app zat_m_proj_travel'
+define service Zat_m_proj_travel_ser_def {
+  expose ZAT_M_proj_travel;
+  expose zat_m_proj_booking;
+  expose ZAT_M_PROJ_BOOKINGSUPPL;
+  expose /DMO/I_Customer;
+  expose /DMO/I_Agency;
+  expose /DMO/I_Carrier;
+  expose /DMO/I_Connection;
+}
